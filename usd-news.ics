@@ -19,73 +19,33 @@ TZNAME:MYT
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:usd-20261201-488dc9d900d6781f@sharvin0345.github.io
-DTSTAMP:20261128T195625Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261201T230000
-DTEND;TZID=Asia/Kuala_Lumpur:20261201T231500
-SUMMARY:USD: ISM Manufacturing PMI
-DESCRIPTION:Time: 11:00 PM Malaysia time\nImpact: High\nForecast: 55\nPrevi
- ous: 55.5\nWhat it means for gold: A stronger reading usually lifts the do
- llar and pushes gold down. A weaker reading can support gold.\nNo new trad
- es 15-30 minutes before or after this release. Not financial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: ISM Manufacturing PMI
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261201-3339238a573cd85b@sharvin0345.github.io
-DTSTAMP:20261128T195625Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261201T230000
-DTEND;TZID=Asia/Kuala_Lumpur:20261201T231500
-SUMMARY:USD: JOLTs Job Openings
-DESCRIPTION:Time: 11:00 PM Malaysia time\nImpact: High\nForecast: 7.5\nPrev
- ious: 7.523\nWhat it means for gold: Stronger-than-forecast USD data usual
- ly lifts the dollar and pushes gold down. Weaker data usually does the opp
- osite.\nNo new trades 15-30 minutes before or after this release. Not fina
- ncial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: JOLTs Job Openings
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261203-15cad2f136927846@sharvin0345.github.io
-DTSTAMP:20261128T195625Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261203T230000
-DTEND;TZID=Asia/Kuala_Lumpur:20261203T231500
-SUMMARY:USD: ISM Services PMI
-DESCRIPTION:Time: 11:00 PM Malaysia time\nImpact: High\nForecast: 54.6\nPre
- vious: 54.5\nWhat it means for gold: A stronger reading usually lifts the 
- dollar and pushes gold down. A weaker reading can support gold.\nNo new tr
- ades 15-30 minutes before or after this release. Not financial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: ISM Services PMI
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261204-ec00d7588061fffa@sharvin0345.github.io
-DTSTAMP:20261128T195625Z
+UID:usd-20261204-4b135377ec1577e4@sharvin0345.github.io
+DTSTAMP:20261129T073514Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261204T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261204T214500
-SUMMARY:USD: Non Farm Payrolls
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 90K\nPrevi
+SUMMARY:USD: Average Hourly Earnings m/m
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0.3%\nPrev
+ ious: 0.4%\nWhat it means for gold: Stronger-than-forecast USD data usuall
+ y lifts the dollar and pushes gold down. Weaker data usually does the oppo
+ site.\nNo new trades 15-30 minutes before or after this release. Not finan
+ cial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: Average Hourly Earnings m/m
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20261204-50e209c0a2f42c55@sharvin0345.github.io
+DTSTAMP:20261129T073514Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20261204T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20261204T214500
+SUMMARY:USD: Non-Farm Employment Change
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 92K\nPrevi
  ous: 165K\nWhat it means for gold: More jobs than forecast usually strengt
  hens the dollar and pushes gold down. A weak jobs number can lift gold.\nN
  o new trades 15-30 minutes before or after this release. Not financial adv
@@ -96,13 +56,13 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Non Farm Payrolls
+DESCRIPTION:USD news in 30 minutes: Non-Farm Employment Change
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261204-2c627c40a4839c1c@sharvin0345.github.io
-DTSTAMP:20261128T195625Z
+DTSTAMP:20261129T073514Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261204T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261204T214500
 SUMMARY:USD: Unemployment Rate
@@ -122,28 +82,8 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:usd-20261204-73241956ddb138ab@sharvin0345.github.io
-DTSTAMP:20261128T195625Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261204T230000
-DTEND;TZID=Asia/Kuala_Lumpur:20261204T231500
-SUMMARY:USD: Michigan Consumer Sentiment Prel
-DESCRIPTION:Time: 11:00 PM Malaysia time\nImpact: High\nForecast: 52.5\nPre
- vious: 51\nWhat it means for gold: A stronger reading usually lifts the do
- llar and pushes gold down. A weaker reading can support gold.\nNo new trad
- es 15-30 minutes before or after this release. Not financial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Michigan Consumer Sentiment Prel
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:usd-20261209-2e2b4e73d6c738fb@sharvin0345.github.io
-DTSTAMP:20261128T195625Z
+DTSTAMP:20261129T073514Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261209T230000
 DTEND;TZID=Asia/Kuala_Lumpur:20261209T231500
 SUMMARY:USD: Existing Home Sales
@@ -164,7 +104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261209-6e76e6d0c946934d@sharvin0345.github.io
-DTSTAMP:20261128T195625Z
+DTSTAMP:20261129T073514Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T030000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T031500
 SUMMARY:USD: Interest Rate
@@ -184,7 +124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261210-a5bbeba1e5923474@sharvin0345.github.io
-DTSTAMP:20261128T195625Z
+DTSTAMP:20261129T073514Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
 SUMMARY:USD: Core Inflation Rate MoM
@@ -204,7 +144,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261210-f1f15fd1cfcb5b17@sharvin0345.github.io
-DTSTAMP:20261128T195625Z
+DTSTAMP:20261129T073514Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
 SUMMARY:USD: Inflation Rate MoM

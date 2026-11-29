@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T19:56:25Z",
+  "generatedAt": "2026-11-29T07:35:14Z",
   "timezone": "Asia/Kuala_Lumpur",
   "window": {
     "start": "2026-11-29",
@@ -29,130 +29,35 @@
   ],
   "events": [
     {
-      "id": "usd-20261130-3999496656194ce9@sharvin0345.github.io",
-      "title": "Chicago PMI",
-      "impact": "Medium",
-      "forecast": "55",
-      "previous": "55.3",
-      "startsAt": "2026-11-30T14:45:00Z",
-      "dateKey": "2026-11-30",
-      "timeMyt": "10:45 PM",
-      "nearSessions": [],
-      "goldNote": "A stronger reading usually lifts the dollar and pushes gold down. A weaker reading can support gold.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261130-0e53a788563c13fe@sharvin0345.github.io",
-      "title": "Dallas Fed Manufacturing Index",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": "13.4",
-      "startsAt": "2026-11-30T15:30:00Z",
-      "dateKey": "2026-11-30",
-      "timeMyt": "11:30 PM",
-      "nearSessions": [],
-      "goldNote": "Stronger-than-forecast USD data usually lifts the dollar and pushes gold down. Weaker data usually does the opposite.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261201-2f781521a2603586@sharvin0345.github.io",
-      "title": "ISM Manufacturing Employment",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": "52.4",
-      "startsAt": "2026-12-01T15:00:00Z",
-      "dateKey": "2026-12-01",
-      "timeMyt": "11:00 PM",
-      "nearSessions": [],
-      "goldNote": "A stronger reading usually lifts the dollar and pushes gold down. A weaker reading can support gold.",
-      "source": "TradingView"
-    },
-    {
       "id": "usd-20261201-488dc9d900d6781f@sharvin0345.github.io",
       "title": "ISM Manufacturing PMI",
-      "impact": "High",
-      "forecast": "55",
+      "impact": "Medium",
+      "forecast": "55.2",
       "previous": "55.5",
       "startsAt": "2026-12-01T15:00:00Z",
       "dateKey": "2026-12-01",
       "timeMyt": "11:00 PM",
       "nearSessions": [],
       "goldNote": "A stronger reading usually lifts the dollar and pushes gold down. A weaker reading can support gold.",
-      "source": "TradingView"
+      "source": "Forex Factory"
     },
     {
       "id": "usd-20261201-3339238a573cd85b@sharvin0345.github.io",
-      "title": "JOLTs Job Openings",
-      "impact": "High",
-      "forecast": "7.5",
-      "previous": "7.523",
+      "title": "JOLTS Job Openings",
+      "impact": "Medium",
+      "forecast": "7.49M",
+      "previous": "7.52M",
       "startsAt": "2026-12-01T15:00:00Z",
       "dateKey": "2026-12-01",
       "timeMyt": "11:00 PM",
       "nearSessions": [],
       "goldNote": "Stronger-than-forecast USD data usually lifts the dollar and pushes gold down. Weaker data usually does the opposite.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261202-7fe470fc47f32a88@sharvin0345.github.io",
-      "title": "ADP Employment Change",
-      "impact": "Medium",
-      "forecast": "80K",
-      "previous": "86K",
-      "startsAt": "2026-12-02T13:15:00Z",
-      "dateKey": "2026-12-02",
-      "timeMyt": "9:15 PM",
-      "nearSessions": [
-        "9:30 PM"
-      ],
-      "goldNote": "More jobs than forecast usually strengthens the dollar and pushes gold down. A weak jobs number can lift gold.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261203-5d52dc25f3b8602d@sharvin0345.github.io",
-      "title": "Initial Jobless Claims",
-      "impact": "Medium",
-      "forecast": "195K",
-      "previous": "189K",
-      "startsAt": "2026-12-03T13:30:00Z",
-      "dateKey": "2026-12-03",
-      "timeMyt": "9:30 PM",
-      "nearSessions": [
-        "9:30 PM"
-      ],
-      "goldNote": "More people out of work usually weakens the dollar and can lift gold. Fewer claims usually push gold down.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261203-51a222734af43f20@sharvin0345.github.io",
-      "title": "Durable Goods Orders Ex Transp MoM Final",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": "0.5%",
-      "startsAt": "2026-12-03T15:00:00Z",
-      "dateKey": "2026-12-03",
-      "timeMyt": "11:00 PM",
-      "nearSessions": [],
-      "goldNote": "Stronger-than-forecast USD data usually lifts the dollar and pushes gold down. Weaker data usually does the opposite.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261203-d715e4a652e81618@sharvin0345.github.io",
-      "title": "Factory Orders MoM",
-      "impact": "Medium",
-      "forecast": "0.4%",
-      "previous": "1.8%",
-      "startsAt": "2026-12-03T15:00:00Z",
-      "dateKey": "2026-12-03",
-      "timeMyt": "11:00 PM",
-      "nearSessions": [],
-      "goldNote": "Stronger-than-forecast USD data usually lifts the dollar and pushes gold down. Weaker data usually does the opposite.",
-      "source": "TradingView"
+      "source": "Forex Factory"
     },
     {
       "id": "usd-20261203-15cad2f136927846@sharvin0345.github.io",
       "title": "ISM Services PMI",
-      "impact": "High",
+      "impact": "Medium",
       "forecast": "54.6",
       "previous": "54.5",
       "startsAt": "2026-12-03T15:00:00Z",
@@ -160,12 +65,12 @@
       "timeMyt": "11:00 PM",
       "nearSessions": [],
       "goldNote": "A stronger reading usually lifts the dollar and pushes gold down. A weaker reading can support gold.",
-      "source": "TradingView"
+      "source": "Forex Factory"
     },
     {
-      "id": "usd-20261204-3b47d15280340ebc@sharvin0345.github.io",
-      "title": "Average Hourly Earnings MoM",
-      "impact": "Medium",
+      "id": "usd-20261204-4b135377ec1577e4@sharvin0345.github.io",
+      "title": "Average Hourly Earnings m/m",
+      "impact": "High",
       "forecast": "0.3%",
       "previous": "0.4%",
       "startsAt": "2026-12-04T13:30:00Z",
@@ -175,13 +80,13 @@
         "9:30 PM"
       ],
       "goldNote": "Stronger-than-forecast USD data usually lifts the dollar and pushes gold down. Weaker data usually does the opposite.",
-      "source": "TradingView"
+      "source": "Forex Factory"
     },
     {
-      "id": "usd-20261204-ec00d7588061fffa@sharvin0345.github.io",
-      "title": "Non Farm Payrolls",
+      "id": "usd-20261204-50e209c0a2f42c55@sharvin0345.github.io",
+      "title": "Non-Farm Employment Change",
       "impact": "High",
-      "forecast": "90K",
+      "forecast": "92K",
       "previous": "165K",
       "startsAt": "2026-12-04T13:30:00Z",
       "dateKey": "2026-12-04",
@@ -190,7 +95,7 @@
         "9:30 PM"
       ],
       "goldNote": "More jobs than forecast usually strengthens the dollar and pushes gold down. A weak jobs number can lift gold.",
-      "source": "TradingView"
+      "source": "Forex Factory"
     },
     {
       "id": "usd-20261204-2c627c40a4839c1c@sharvin0345.github.io",
@@ -205,20 +110,33 @@
         "9:30 PM"
       ],
       "goldNote": "A higher unemployment rate usually weakens the dollar and can lift gold. A lower rate usually pushes gold down.",
-      "source": "TradingView"
+      "source": "Forex Factory"
     },
     {
-      "id": "usd-20261204-73241956ddb138ab@sharvin0345.github.io",
-      "title": "Michigan Consumer Sentiment Prel",
-      "impact": "High",
-      "forecast": "52.5",
-      "previous": "51",
+      "id": "usd-20261204-9ccdae6d59fa9b91@sharvin0345.github.io",
+      "title": "Prelim UoM Consumer Sentiment",
+      "impact": "Medium",
+      "forecast": "53.1",
+      "previous": "51.0",
       "startsAt": "2026-12-04T15:00:00Z",
       "dateKey": "2026-12-04",
       "timeMyt": "11:00 PM",
       "nearSessions": [],
       "goldNote": "A stronger reading usually lifts the dollar and pushes gold down. A weaker reading can support gold.",
-      "source": "TradingView"
+      "source": "Forex Factory"
+    },
+    {
+      "id": "usd-20261204-f43b487fe75b0baf@sharvin0345.github.io",
+      "title": "Prelim UoM Inflation Expectations",
+      "impact": "Medium",
+      "forecast": null,
+      "previous": "4.3%",
+      "startsAt": "2026-12-04T15:00:00Z",
+      "dateKey": "2026-12-04",
+      "timeMyt": "11:00 PM",
+      "nearSessions": [],
+      "goldNote": "Hotter inflation usually lifts the dollar and pushes gold down. A cooler print can support gold.",
+      "source": "Forex Factory"
     },
     {
       "id": "usd-20261207-761327b5e8d0d996@sharvin0345.github.io",
