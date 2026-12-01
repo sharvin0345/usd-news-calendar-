@@ -20,7 +20,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:usd-20261204-4b135377ec1577e4@sharvin0345.github.io
-DTSTAMP:20261130T083247Z
+DTSTAMP:20261201T015223Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261204T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261204T214500
 SUMMARY:USD: Average Hourly Earnings m/m
@@ -41,11 +41,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261204-50e209c0a2f42c55@sharvin0345.github.io
-DTSTAMP:20261130T083247Z
+DTSTAMP:20261201T015223Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261204T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261204T214500
 SUMMARY:USD: Non-Farm Employment Change
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 92K\nPrevi
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 94K\nPrevi
  ous: 165K\nWhat it means for gold: More jobs than forecast usually strengt
  hens the dollar and pushes gold down. A weak jobs number can lift gold.\nN
  o new trades 15-30 minutes before or after this release. Not financial adv
@@ -62,7 +62,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261204-2c627c40a4839c1c@sharvin0345.github.io
-DTSTAMP:20261130T083247Z
+DTSTAMP:20261201T015223Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261204T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261204T214500
 SUMMARY:USD: Unemployment Rate
@@ -83,7 +83,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261209-2e2b4e73d6c738fb@sharvin0345.github.io
-DTSTAMP:20261130T083247Z
+DTSTAMP:20261201T015223Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261209T230000
 DTEND;TZID=Asia/Kuala_Lumpur:20261209T231500
 SUMMARY:USD: Existing Home Sales
@@ -104,7 +104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261209-6e76e6d0c946934d@sharvin0345.github.io
-DTSTAMP:20261130T083247Z
+DTSTAMP:20261201T015223Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T030000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T031500
 SUMMARY:USD: Interest Rate
@@ -124,14 +124,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261210-a5bbeba1e5923474@sharvin0345.github.io
-DTSTAMP:20261130T083247Z
+DTSTAMP:20261201T015223Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
 SUMMARY:USD: Core Inflation Rate MoM
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
- ous: 0.3%\nWhat it means for gold: Hotter inflation usually lifts the doll
- ar and pushes gold down. A cooler print can support gold.\nNo new trades 1
- 5-30 minutes before or after this release. Not financial advice.
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0.2%\nPrev
+ ious: 0.3%\nWhat it means for gold: Hotter inflation usually lifts the dol
+ lar and pushes gold down. A cooler print can support gold.\nNo new trades 
+ 15-30 minutes before or after this release. Not financial advice.
 LOCATION:Malaysia time
 URL:https://sharvin0345.github.io/usd-news-calendar-/
 STATUS:CONFIRMED
@@ -144,14 +144,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261210-f1f15fd1cfcb5b17@sharvin0345.github.io
-DTSTAMP:20261130T083247Z
+DTSTAMP:20261201T015223Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
 SUMMARY:USD: Inflation Rate MoM
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
- ous: 0.4%\nWhat it means for gold: Hotter inflation usually lifts the doll
- ar and pushes gold down. A cooler print can support gold.\nNo new trades 1
- 5-30 minutes before or after this release. Not financial advice.
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0%\nPrevio
+ us: 0.4%\nWhat it means for gold: Hotter inflation usually lifts the dolla
+ r and pushes gold down. A cooler print can support gold.\nNo new trades 15
+ -30 minutes before or after this release. Not financial advice.
 LOCATION:Malaysia time
 URL:https://sharvin0345.github.io/usd-news-calendar-/
 STATUS:CONFIRMED
