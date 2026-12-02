@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T10:46:17Z",
+  "generatedAt": "2026-12-02T21:39:16Z",
   "timezone": "Asia/Kuala_Lumpur",
   "window": {
     "start": "2026-11-29",
@@ -198,7 +198,7 @@
       "id": "usd-20261209-6e76e6d0c946934d@sharvin0345.github.io",
       "title": "Interest Rate",
       "impact": "High",
-      "forecast": null,
+      "forecast": "4.25%",
       "previous": null,
       "startsAt": "2026-12-09T19:00:00Z",
       "dateKey": "2026-12-10",
