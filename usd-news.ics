@@ -19,71 +19,8 @@ TZNAME:MYT
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:usd-20261204-4b135377ec1577e4@sharvin0345.github.io
-DTSTAMP:20261205T075455Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261204T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261204T214500
-SUMMARY:USD: Average Hourly Earnings m/m
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0.3%\nPrev
- ious: 0.4%\nWhat it means for gold: Stronger-than-forecast USD data usuall
- y lifts the dollar and pushes gold down. Weaker data usually does the oppo
- site.\nNo new trades 15-30 minutes before or after this release. Not finan
- cial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Average Hourly Earnings m/m
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261204-50e209c0a2f42c55@sharvin0345.github.io
-DTSTAMP:20261205T075455Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261204T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261204T214500
-SUMMARY:USD: Non-Farm Employment Change
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 92K\nPrevi
- ous: 165K\nWhat it means for gold: More jobs than forecast usually strengt
- hens the dollar and pushes gold down. A weak jobs number can lift gold.\nN
- o new trades 15-30 minutes before or after this release. Not financial adv
- ice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Non-Farm Employment Change
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261204-2c627c40a4839c1c@sharvin0345.github.io
-DTSTAMP:20261205T075455Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261204T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261204T214500
-SUMMARY:USD: Unemployment Rate
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 4.1%\nPrev
- ious: 4.1%\nWhat it means for gold: A higher unemployment rate usually wea
- kens the dollar and can lift gold. A lower rate usually pushes gold down.\
- nNo new trades 15-30 minutes before or after this release. Not financial a
- dvice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Unemployment Rate
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:usd-20261209-2e2b4e73d6c738fb@sharvin0345.github.io
-DTSTAMP:20261205T075455Z
+DTSTAMP:20261205T202236Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261209T230000
 DTEND;TZID=Asia/Kuala_Lumpur:20261209T231500
 SUMMARY:USD: Existing Home Sales
@@ -104,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261209-6e76e6d0c946934d@sharvin0345.github.io
-DTSTAMP:20261205T075455Z
+DTSTAMP:20261205T202236Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T030000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T031500
 SUMMARY:USD: Interest Rate
@@ -124,7 +61,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261210-a5bbeba1e5923474@sharvin0345.github.io
-DTSTAMP:20261205T075455Z
+DTSTAMP:20261205T202236Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
 SUMMARY:USD: Core Inflation Rate MoM
@@ -144,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261210-f1f15fd1cfcb5b17@sharvin0345.github.io
-DTSTAMP:20261205T075455Z
+DTSTAMP:20261205T202236Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
 SUMMARY:USD: Inflation Rate MoM
@@ -159,6 +96,88 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:USD news in 30 minutes: Inflation Rate MoM
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20261215-56e3a4969581ec9c@sharvin0345.github.io
+DTSTAMP:20261205T202236Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20261215T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20261215T214500
+SUMMARY:USD: PPI MoM
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
+ ous: 0.3%\nWhat it means for gold: Hotter inflation usually lifts the doll
+ ar and pushes gold down. A cooler print can support gold.\nNo new trades 1
+ 5-30 minutes before or after this release. Not financial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: PPI MoM
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20261216-fc3ef132a8bf7306@sharvin0345.github.io
+DTSTAMP:20261205T202236Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20261216T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20261216T214500
+SUMMARY:USD: Retail Sales MoM
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
+ ous: 0.2%\nWhat it means for gold: A stronger reading usually lifts the do
+ llar and pushes gold down. A weaker reading can support gold.\nNo new trad
+ es 15-30 minutes before or after this release. Not financial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: Retail Sales MoM
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20261217-333ade689a7d33e7@sharvin0345.github.io
+DTSTAMP:20261205T202236Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20261217T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20261217T214500
+SUMMARY:USD: Building Permits Prel
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
+ ous: 1.295\nWhat it means for gold: Stronger-than-forecast USD data usuall
+ y lifts the dollar and pushes gold down. Weaker data usually does the oppo
+ site.\nNo new trades 15-30 minutes before or after this release. Not finan
+ cial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: Building Permits Prel
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20261217-445bb890368d5004@sharvin0345.github.io
+DTSTAMP:20261205T202236Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20261217T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20261217T214500
+SUMMARY:USD: Housing Starts
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
+ ous: 1.309\nWhat it means for gold: Stronger-than-forecast USD data usuall
+ y lifts the dollar and pushes gold down. Weaker data usually does the oppo
+ site.\nNo new trades 15-30 minutes before or after this release. Not finan
+ cial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: Housing Starts
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
