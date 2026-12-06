@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T20:22:36Z",
+  "generatedAt": "2026-12-06T07:41:15Z",
   "timezone": "Asia/Kuala_Lumpur",
   "window": {
     "start": "2026-12-06",
@@ -29,163 +29,60 @@
   ],
   "events": [
     {
-      "id": "usd-20261207-761327b5e8d0d996@sharvin0345.github.io",
-      "title": "United States-NY Fed Consumer Expectation-NY Fed Inflation Expectation 1yr *",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": "3.9%",
-      "startsAt": "2026-12-07T16:00:00Z",
-      "dateKey": "2026-12-08",
-      "timeMyt": "12:00 AM",
-      "nearSessions": [],
-      "goldNote": "Hotter inflation usually lifts the dollar and pushes gold down. A cooler print can support gold.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261208-98bc6e4d3a3fe631@sharvin0345.github.io",
-      "title": "ADP Employment Change Weekly",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": "21000",
-      "startsAt": "2026-12-08T13:15:00Z",
-      "dateKey": "2026-12-08",
-      "timeMyt": "9:15 PM",
-      "nearSessions": [
-        "9:30 PM"
-      ],
-      "goldNote": "More jobs than forecast usually strengthens the dollar and pushes gold down. A weak jobs number can lift gold.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261208-69a350152b8452fa@sharvin0345.github.io",
-      "title": "Goods Trade Balance",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": "-135.08",
-      "startsAt": "2026-12-08T13:30:00Z",
-      "dateKey": "2026-12-08",
-      "timeMyt": "9:30 PM",
-      "nearSessions": [
-        "9:30 PM"
-      ],
-      "goldNote": "Stronger-than-forecast USD data usually lifts the dollar and pushes gold down. Weaker data usually does the opposite.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261209-2e2b4e73d6c738fb@sharvin0345.github.io",
-      "title": "Existing Home Sales",
+      "id": "usd-20261209-20cdc88fa8d9bf4e@sharvin0345.github.io",
+      "title": "FOMC Economic Projections",
       "impact": "High",
-      "forecast": "3.65",
-      "previous": "3.75",
-      "startsAt": "2026-12-09T15:00:00Z",
-      "dateKey": "2026-12-09",
-      "timeMyt": "11:00 PM",
+      "forecast": null,
+      "previous": null,
+      "startsAt": "2026-12-09T19:00:00Z",
+      "dateKey": "2026-12-10",
+      "timeMyt": "3:00 AM",
       "nearSessions": [],
-      "goldNote": "Stronger-than-forecast USD data usually lifts the dollar and pushes gold down. Weaker data usually does the opposite.",
-      "source": "TradingView"
+      "goldNote": "A hawkish Fed or higher rates usually pushes gold down. A cut or a dovish tone usually supports gold.",
+      "source": "Forex Factory"
     },
     {
-      "id": "usd-20261209-6e76e6d0c946934d@sharvin0345.github.io",
-      "title": "Interest Rate",
+      "id": "usd-20261209-c6c3b1dddae5208a@sharvin0345.github.io",
+      "title": "FOMC Statement",
+      "impact": "High",
+      "forecast": null,
+      "previous": null,
+      "startsAt": "2026-12-09T19:00:00Z",
+      "dateKey": "2026-12-10",
+      "timeMyt": "3:00 AM",
+      "nearSessions": [],
+      "goldNote": "A hawkish Fed or higher rates usually pushes gold down. A cut or a dovish tone usually supports gold.",
+      "source": "Forex Factory"
+    },
+    {
+      "id": "usd-20261209-9fb3c05035815ff9@sharvin0345.github.io",
+      "title": "Federal Funds Rate",
       "impact": "High",
       "forecast": "4.25%",
-      "previous": null,
+      "previous": "4.00%",
       "startsAt": "2026-12-09T19:00:00Z",
       "dateKey": "2026-12-10",
       "timeMyt": "3:00 AM",
       "nearSessions": [],
       "goldNote": "A hawkish Fed or higher rates usually pushes gold down. A cut or a dovish tone usually supports gold.",
-      "source": "TradingView"
+      "source": "Forex Factory"
     },
     {
-      "id": "usd-20261209-b7632e429105b351@sharvin0345.github.io",
-      "title": "Interest Rate Projection - 3rd Yr",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": "3.6%",
-      "startsAt": "2026-12-09T19:00:00Z",
-      "dateKey": "2026-12-10",
-      "timeMyt": "3:00 AM",
-      "nearSessions": [],
-      "goldNote": "A hawkish Fed or higher rates usually pushes gold down. A cut or a dovish tone usually supports gold.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261209-926eacef702c45f4@sharvin0345.github.io",
-      "title": "Interest Rate on Reserve Balances",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": null,
-      "startsAt": "2026-12-09T19:00:00Z",
-      "dateKey": "2026-12-10",
-      "timeMyt": "3:00 AM",
-      "nearSessions": [],
-      "goldNote": "A hawkish Fed or higher rates usually pushes gold down. A cut or a dovish tone usually supports gold.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261210-075448bb81d47002@sharvin0345.github.io",
-      "title": "CPI",
-      "impact": "Medium",
-      "forecast": "335.958",
-      "previous": "337.511",
-      "startsAt": "2026-12-10T13:30:00Z",
-      "dateKey": "2026-12-10",
-      "timeMyt": "9:30 PM",
-      "nearSessions": [
-        "9:30 PM"
-      ],
-      "goldNote": "Hotter inflation usually lifts the dollar and pushes gold down. A cooler print can support gold.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261210-b679872e4dcb8464@sharvin0345.github.io",
-      "title": "CPI seasonally adjusted",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": "337.48",
-      "startsAt": "2026-12-10T13:30:00Z",
-      "dateKey": "2026-12-10",
-      "timeMyt": "9:30 PM",
-      "nearSessions": [
-        "9:30 PM"
-      ],
-      "goldNote": "Hotter inflation usually lifts the dollar and pushes gold down. A cooler print can support gold.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261210-a2a0fdd46f889d2e@sharvin0345.github.io",
-      "title": "CPI-W",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": "331.147",
-      "startsAt": "2026-12-10T13:30:00Z",
-      "dateKey": "2026-12-10",
-      "timeMyt": "9:30 PM",
-      "nearSessions": [
-        "9:30 PM"
-      ],
-      "goldNote": "Hotter inflation usually lifts the dollar and pushes gold down. A cooler print can support gold.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261210-a5bbeba1e5923474@sharvin0345.github.io",
-      "title": "Core Inflation Rate MoM",
+      "id": "usd-20261209-8106447e58f5a3bc@sharvin0345.github.io",
+      "title": "FOMC Press Conference",
       "impact": "High",
-      "forecast": "0.2%",
-      "previous": "0.3%",
-      "startsAt": "2026-12-10T13:30:00Z",
+      "forecast": null,
+      "previous": null,
+      "startsAt": "2026-12-09T19:30:00Z",
       "dateKey": "2026-12-10",
-      "timeMyt": "9:30 PM",
-      "nearSessions": [
-        "9:30 PM"
-      ],
-      "goldNote": "Hotter inflation usually lifts the dollar and pushes gold down. A cooler print can support gold.",
-      "source": "TradingView"
+      "timeMyt": "3:30 AM",
+      "nearSessions": [],
+      "goldNote": "A hawkish Fed or higher rates usually pushes gold down. A cut or a dovish tone usually supports gold.",
+      "source": "Forex Factory"
     },
     {
-      "id": "usd-20261210-f1f15fd1cfcb5b17@sharvin0345.github.io",
-      "title": "Inflation Rate MoM",
+      "id": "usd-20261210-28dddb5d3dfab07d@sharvin0345.github.io",
+      "title": "CPI m/m",
       "impact": "High",
       "forecast": "-0.1%",
       "previous": "0.4%",
@@ -196,14 +93,14 @@
         "9:30 PM"
       ],
       "goldNote": "Hotter inflation usually lifts the dollar and pushes gold down. A cooler print can support gold.",
-      "source": "TradingView"
+      "source": "Forex Factory"
     },
     {
-      "id": "usd-20261210-acad001eb6480c69@sharvin0345.github.io",
-      "title": "Inflation Rate MoM NSA",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": "0.17%",
+      "id": "usd-20261210-9a5ab13e71d818ec@sharvin0345.github.io",
+      "title": "CPI y/y",
+      "impact": "High",
+      "forecast": "3.7%",
+      "previous": "3.7%",
       "startsAt": "2026-12-10T13:30:00Z",
       "dateKey": "2026-12-10",
       "timeMyt": "9:30 PM",
@@ -211,37 +108,50 @@
         "9:30 PM"
       ],
       "goldNote": "Hotter inflation usually lifts the dollar and pushes gold down. A cooler print can support gold.",
-      "source": "TradingView"
+      "source": "Forex Factory"
     },
     {
-      "id": "usd-20261210-d51d51d10be61515@sharvin0345.github.io",
-      "title": "Initial Jobless Claims",
-      "impact": "Medium",
-      "forecast": "190K",
-      "previous": "181K",
+      "id": "usd-20261210-03c61f31f95362db@sharvin0345.github.io",
+      "title": "Core CPI m/m",
+      "impact": "High",
+      "forecast": "0.2%",
+      "previous": "0.3%",
       "startsAt": "2026-12-10T13:30:00Z",
       "dateKey": "2026-12-10",
       "timeMyt": "9:30 PM",
       "nearSessions": [
         "9:30 PM"
       ],
-      "goldNote": "More people out of work usually weakens the dollar and can lift gold. Fewer claims usually push gold down.",
-      "source": "TradingView"
+      "goldNote": "Hotter inflation usually lifts the dollar and pushes gold down. A cooler print can support gold.",
+      "source": "Forex Factory"
     },
     {
-      "id": "usd-20261210-7718f76919bce464@sharvin0345.github.io",
-      "title": "Real Average Weekly Earnings MoM",
+      "id": "usd-20261210-0f621bbf375374b2@sharvin0345.github.io",
+      "title": "Core CPI y/y",
+      "impact": "High",
+      "forecast": "2.9%",
+      "previous": "2.6%",
+      "startsAt": "2026-12-10T13:30:00Z",
+      "dateKey": "2026-12-10",
+      "timeMyt": "9:30 PM",
+      "nearSessions": [
+        "9:30 PM"
+      ],
+      "goldNote": "Hotter inflation usually lifts the dollar and pushes gold down. A cooler print can support gold.",
+      "source": "Forex Factory"
+    },
+    {
+      "id": "usd-20261211-8ddf190d82e54cfc@sharvin0345.github.io",
+      "title": "FOMC Member Waller Speaks",
       "impact": "Medium",
       "forecast": null,
-      "previous": "0%",
-      "startsAt": "2026-12-10T13:30:00Z",
-      "dateKey": "2026-12-10",
-      "timeMyt": "9:30 PM",
-      "nearSessions": [
-        "9:30 PM"
-      ],
-      "goldNote": "Stronger-than-forecast USD data usually lifts the dollar and pushes gold down. Weaker data usually does the opposite.",
-      "source": "TradingView"
+      "previous": null,
+      "startsAt": "2026-12-11T19:00:00Z",
+      "dateKey": "2026-12-12",
+      "timeMyt": "3:00 AM",
+      "nearSessions": [],
+      "goldNote": "A hawkish Fed or higher rates usually pushes gold down. A cut or a dovish tone usually supports gold.",
+      "source": "Forex Factory"
     },
     {
       "id": "usd-20261215-2d185b01e82a4b28@sharvin0345.github.io",
