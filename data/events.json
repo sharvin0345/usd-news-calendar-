@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T08:22:18Z",
+  "generatedAt": "2026-12-08T01:53:57Z",
   "timezone": "Asia/Kuala_Lumpur",
   "window": {
     "start": "2026-12-06",
@@ -172,7 +172,7 @@
       "id": "usd-20261215-b521ec092e7b7b1a@sharvin0345.github.io",
       "title": "Core PPI MoM",
       "impact": "Medium",
-      "forecast": null,
+      "forecast": "0.2%",
       "previous": "0.3%",
       "startsAt": "2026-12-15T13:30:00Z",
       "dateKey": "2026-12-15",
@@ -217,7 +217,7 @@
       "id": "usd-20261215-56e3a4969581ec9c@sharvin0345.github.io",
       "title": "PPI MoM",
       "impact": "High",
-      "forecast": null,
+      "forecast": "-0.1%",
       "previous": "0.3%",
       "startsAt": "2026-12-15T13:30:00Z",
       "dateKey": "2026-12-15",
