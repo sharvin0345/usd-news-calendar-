@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T10:58:38Z",
+  "generatedAt": "2026-12-08T23:29:37Z",
   "timezone": "Asia/Kuala_Lumpur",
   "window": {
     "start": "2026-12-06",
@@ -28,6 +28,19 @@
     }
   ],
   "events": [
+    {
+      "id": "usd-20261208-8e023f4e10e53f84@sharvin0345.github.io",
+      "title": "Treasury Sec Bessent Speaks",
+      "impact": "Medium",
+      "forecast": null,
+      "previous": null,
+      "startsAt": "2026-12-08T14:30:00Z",
+      "dateKey": "2026-12-08",
+      "timeMyt": "10:30 PM",
+      "nearSessions": [],
+      "goldNote": "Stronger-than-forecast USD data usually lifts the dollar and pushes gold down. Weaker data usually does the opposite.",
+      "source": "Forex Factory"
+    },
     {
       "id": "usd-20261209-20cdc88fa8d9bf4e@sharvin0345.github.io",
       "title": "FOMC Economic Projections",
@@ -158,7 +171,7 @@
       "title": "ADP Employment Change Weekly",
       "impact": "Medium",
       "forecast": null,
-      "previous": null,
+      "previous": "9000",
       "startsAt": "2026-12-15T13:15:00Z",
       "dateKey": "2026-12-15",
       "timeMyt": "9:15 PM",
