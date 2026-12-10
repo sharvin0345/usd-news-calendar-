@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T02:55:20Z",
+  "generatedAt": "2026-12-10T14:32:18Z",
   "timezone": "Asia/Kuala_Lumpur",
   "window": {
     "start": "2026-12-06",
@@ -371,7 +371,7 @@
       "title": "Initial Jobless Claims",
       "impact": "Medium",
       "forecast": null,
-      "previous": null,
+      "previous": "193K",
       "startsAt": "2026-12-17T13:30:00Z",
       "dateKey": "2026-12-17",
       "timeMyt": "9:30 PM",
