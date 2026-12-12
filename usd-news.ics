@@ -20,7 +20,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:usd-20261209-20cdc88fa8d9bf4e@sharvin0345.github.io
-DTSTAMP:20261212T054756Z
+DTSTAMP:20261212T145146Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T030000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T031500
 SUMMARY:USD: FOMC Economic Projections
@@ -40,7 +40,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261209-c6c3b1dddae5208a@sharvin0345.github.io
-DTSTAMP:20261212T054756Z
+DTSTAMP:20261212T145146Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T030000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T031500
 SUMMARY:USD: FOMC Statement
@@ -60,7 +60,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261209-9fb3c05035815ff9@sharvin0345.github.io
-DTSTAMP:20261212T054756Z
+DTSTAMP:20261212T145146Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T030000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T031500
 SUMMARY:USD: Federal Funds Rate
@@ -80,7 +80,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261209-8106447e58f5a3bc@sharvin0345.github.io
-DTSTAMP:20261212T054756Z
+DTSTAMP:20261212T145146Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T033000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T034500
 SUMMARY:USD: FOMC Press Conference
@@ -100,7 +100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261210-28dddb5d3dfab07d@sharvin0345.github.io
-DTSTAMP:20261212T054756Z
+DTSTAMP:20261212T145146Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
 SUMMARY:USD: CPI m/m
@@ -120,7 +120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261210-9a5ab13e71d818ec@sharvin0345.github.io
-DTSTAMP:20261212T054756Z
+DTSTAMP:20261212T145146Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
 SUMMARY:USD: CPI y/y
@@ -140,7 +140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261210-03c61f31f95362db@sharvin0345.github.io
-DTSTAMP:20261212T054756Z
+DTSTAMP:20261212T145146Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
 SUMMARY:USD: Core CPI m/m
@@ -160,7 +160,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261210-0f621bbf375374b2@sharvin0345.github.io
-DTSTAMP:20261212T054756Z
+DTSTAMP:20261212T145146Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
 SUMMARY:USD: Core CPI y/y
@@ -180,11 +180,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261215-56e3a4969581ec9c@sharvin0345.github.io
-DTSTAMP:20261212T054756Z
+DTSTAMP:20261212T145146Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261215T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261215T214500
 SUMMARY:USD: PPI MoM
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: -0.1%\nPre
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: -0.2%\nPre
  vious: 0.3%\nWhat it means for gold: Hotter inflation usually lifts the do
  llar and pushes gold down. A cooler print can support gold.\nNo new trades
   15-30 minutes before or after this release. Not financial advice.
@@ -200,14 +200,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261216-fc3ef132a8bf7306@sharvin0345.github.io
-DTSTAMP:20261212T054756Z
+DTSTAMP:20261212T145146Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261216T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261216T214500
 SUMMARY:USD: Retail Sales MoM
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
- ous: 0.2%\nWhat it means for gold: A stronger reading usually lifts the do
- llar and pushes gold down. A weaker reading can support gold.\nNo new trad
- es 15-30 minutes before or after this release. Not financial advice.
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0%\nPrevio
+ us: 0.2%\nWhat it means for gold: A stronger reading usually lifts the dol
+ lar and pushes gold down. A weaker reading can support gold.\nNo new trade
+ s 15-30 minutes before or after this release. Not financial advice.
 LOCATION:Malaysia time
 URL:https://sharvin0345.github.io/usd-news-calendar-/
 STATUS:CONFIRMED
@@ -220,15 +220,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261217-333ade689a7d33e7@sharvin0345.github.io
-DTSTAMP:20261212T054756Z
+DTSTAMP:20261212T145146Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261217T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261217T214500
 SUMMARY:USD: Building Permits Prel
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
- ous: 1.295\nWhat it means for gold: Stronger-than-forecast USD data usuall
- y lifts the dollar and pushes gold down. Weaker data usually does the oppo
- site.\nNo new trades 15-30 minutes before or after this release. Not finan
- cial advice.
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 1.315\nPre
+ vious: 1.295\nWhat it means for gold: Stronger-than-forecast USD data usua
+ lly lifts the dollar and pushes gold down. Weaker data usually does the op
+ posite.\nNo new trades 15-30 minutes before or after this release. Not fin
+ ancial advice.
 LOCATION:Malaysia time
 URL:https://sharvin0345.github.io/usd-news-calendar-/
 STATUS:CONFIRMED
@@ -241,15 +241,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261217-445bb890368d5004@sharvin0345.github.io
-DTSTAMP:20261212T054756Z
+DTSTAMP:20261212T145146Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261217T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261217T214500
 SUMMARY:USD: Housing Starts
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
- ous: 1.309\nWhat it means for gold: Stronger-than-forecast USD data usuall
- y lifts the dollar and pushes gold down. Weaker data usually does the oppo
- site.\nNo new trades 15-30 minutes before or after this release. Not finan
- cial advice.
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 1.253\nPre
+ vious: 1.309\nWhat it means for gold: Stronger-than-forecast USD data usua
+ lly lifts the dollar and pushes gold down. Weaker data usually does the op
+ posite.\nNo new trades 15-30 minutes before or after this release. Not fin
+ ancial advice.
 LOCATION:Malaysia time
 URL:https://sharvin0345.github.io/usd-news-calendar-/
 STATUS:CONFIRMED
