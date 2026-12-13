@@ -19,11 +19,31 @@ TZNAME:MYT
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:usd-20261215-56e3a4969581ec9c@sharvin0345.github.io
-DTSTAMP:20261213T042000Z
+UID:usd-20261215-da3b95ae7ab6e0f3@sharvin0345.github.io
+DTSTAMP:20261213T133139Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261215T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261215T214500
-SUMMARY:USD: PPI MoM
+SUMMARY:USD: Core PPI m/m
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0.2%\nPrev
+ ious: 0.3%\nWhat it means for gold: Hotter inflation usually lifts the dol
+ lar and pushes gold down. A cooler print can support gold.\nNo new trades 
+ 15-30 minutes before or after this release. Not financial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: Core PPI m/m
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20261215-60ce41798c8e2e59@sharvin0345.github.io
+DTSTAMP:20261213T133139Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20261215T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20261215T214500
+SUMMARY:USD: PPI m/m
 DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: -0.2%\nPre
  vious: 0.3%\nWhat it means for gold: Hotter inflation usually lifts the do
  llar and pushes gold down. A cooler print can support gold.\nNo new trades
@@ -34,75 +54,53 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: PPI MoM
+DESCRIPTION:USD news in 30 minutes: PPI m/m
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:usd-20261216-fc3ef132a8bf7306@sharvin0345.github.io
-DTSTAMP:20261213T042000Z
+UID:usd-20261216-3768700a1417ff28@sharvin0345.github.io
+DTSTAMP:20261213T133139Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261216T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261216T214500
-SUMMARY:USD: Retail Sales MoM
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0%\nPrevio
- us: 0.2%\nWhat it means for gold: A stronger reading usually lifts the dol
- lar and pushes gold down. A weaker reading can support gold.\nNo new trade
- s 15-30 minutes before or after this release. Not financial advice.
+SUMMARY:USD: Core Retail Sales m/m
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: -0.1%\nPre
+ vious: 0.6%\nWhat it means for gold: A stronger reading usually lifts the 
+ dollar and pushes gold down. A weaker reading can support gold.\nNo new tr
+ ades 15-30 minutes before or after this release. Not financial advice.
 LOCATION:Malaysia time
 URL:https://sharvin0345.github.io/usd-news-calendar-/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Retail Sales MoM
+DESCRIPTION:USD news in 30 minutes: Core Retail Sales m/m
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:usd-20261217-333ade689a7d33e7@sharvin0345.github.io
-DTSTAMP:20261213T042000Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261217T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261217T214500
-SUMMARY:USD: Building Permits Prel
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 1.315\nPre
- vious: 1.295\nWhat it means for gold: Stronger-than-forecast USD data usua
- lly lifts the dollar and pushes gold down. Weaker data usually does the op
- posite.\nNo new trades 15-30 minutes before or after this release. Not fin
- ancial advice.
+UID:usd-20261216-37e0e04f0115b3e5@sharvin0345.github.io
+DTSTAMP:20261213T133139Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20261216T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20261216T214500
+SUMMARY:USD: Retail Sales m/m
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0.0%\nPrev
+ ious: 0.2%\nWhat it means for gold: A stronger reading usually lifts the d
+ ollar and pushes gold down. A weaker reading can support gold.\nNo new tra
+ des 15-30 minutes before or after this release. Not financial advice.
 LOCATION:Malaysia time
 URL:https://sharvin0345.github.io/usd-news-calendar-/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Building Permits Prel
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261217-445bb890368d5004@sharvin0345.github.io
-DTSTAMP:20261213T042000Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261217T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261217T214500
-SUMMARY:USD: Housing Starts
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 1.253\nPre
- vious: 1.309\nWhat it means for gold: Stronger-than-forecast USD data usua
- lly lifts the dollar and pushes gold down. Weaker data usually does the op
- posite.\nNo new trades 15-30 minutes before or after this release. Not fin
- ancial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Housing Starts
+DESCRIPTION:USD news in 30 minutes: Retail Sales m/m
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261223-81392b9ec5f3541f@sharvin0345.github.io
-DTSTAMP:20261213T042000Z
+DTSTAMP:20261213T133139Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
 SUMMARY:USD: Core PCE Price Index MoM
@@ -122,7 +120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261223-d048c3edb2077fdd@sharvin0345.github.io
-DTSTAMP:20261213T042000Z
+DTSTAMP:20261213T133139Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
 SUMMARY:USD: Durable Goods Orders MoM
@@ -143,7 +141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261223-d2d13727d07ada14@sharvin0345.github.io
-DTSTAMP:20261213T042000Z
+DTSTAMP:20261213T133139Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
 SUMMARY:USD: GDP Growth Rate QoQ Final
@@ -163,7 +161,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261223-689e4bee13358d88@sharvin0345.github.io
-DTSTAMP:20261213T042000Z
+DTSTAMP:20261213T133139Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
 SUMMARY:USD: Personal Income MoM
@@ -184,7 +182,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261223-93d5146c44e8fbea@sharvin0345.github.io
-DTSTAMP:20261213T042000Z
+DTSTAMP:20261213T133139Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
 SUMMARY:USD: Personal Spending MoM
