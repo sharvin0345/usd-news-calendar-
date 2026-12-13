@@ -19,168 +19,8 @@ TZNAME:MYT
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:usd-20261209-20cdc88fa8d9bf4e@sharvin0345.github.io
-DTSTAMP:20261212T145146Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261210T030000
-DTEND;TZID=Asia/Kuala_Lumpur:20261210T031500
-SUMMARY:USD: FOMC Economic Projections
-DESCRIPTION:Time: 3:00 AM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
- ous: n/a\nWhat it means for gold: A hawkish Fed or higher rates usually pu
- shes gold down. A cut or a dovish tone usually supports gold.\nNo new trad
- es 15-30 minutes before or after this release. Not financial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: FOMC Economic Projections
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261209-c6c3b1dddae5208a@sharvin0345.github.io
-DTSTAMP:20261212T145146Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261210T030000
-DTEND;TZID=Asia/Kuala_Lumpur:20261210T031500
-SUMMARY:USD: FOMC Statement
-DESCRIPTION:Time: 3:00 AM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
- ous: n/a\nWhat it means for gold: A hawkish Fed or higher rates usually pu
- shes gold down. A cut or a dovish tone usually supports gold.\nNo new trad
- es 15-30 minutes before or after this release. Not financial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: FOMC Statement
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261209-9fb3c05035815ff9@sharvin0345.github.io
-DTSTAMP:20261212T145146Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261210T030000
-DTEND;TZID=Asia/Kuala_Lumpur:20261210T031500
-SUMMARY:USD: Federal Funds Rate
-DESCRIPTION:Time: 3:00 AM Malaysia time\nImpact: High\nForecast: 4.25%\nPre
- vious: 4.00%\nWhat it means for gold: A hawkish Fed or higher rates usuall
- y pushes gold down. A cut or a dovish tone usually supports gold.\nNo new 
- trades 15-30 minutes before or after this release. Not financial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Federal Funds Rate
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261209-8106447e58f5a3bc@sharvin0345.github.io
-DTSTAMP:20261212T145146Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261210T033000
-DTEND;TZID=Asia/Kuala_Lumpur:20261210T034500
-SUMMARY:USD: FOMC Press Conference
-DESCRIPTION:Time: 3:30 AM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
- ous: n/a\nWhat it means for gold: A hawkish Fed or higher rates usually pu
- shes gold down. A cut or a dovish tone usually supports gold.\nNo new trad
- es 15-30 minutes before or after this release. Not financial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: FOMC Press Conference
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261210-28dddb5d3dfab07d@sharvin0345.github.io
-DTSTAMP:20261212T145146Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
-SUMMARY:USD: CPI m/m
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: -0.1%\nPre
- vious: 0.4%\nWhat it means for gold: Hotter inflation usually lifts the do
- llar and pushes gold down. A cooler print can support gold.\nNo new trades
-  15-30 minutes before or after this release. Not financial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: CPI m/m
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261210-9a5ab13e71d818ec@sharvin0345.github.io
-DTSTAMP:20261212T145146Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
-SUMMARY:USD: CPI y/y
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 3.7%\nPrev
- ious: 3.7%\nWhat it means for gold: Hotter inflation usually lifts the dol
- lar and pushes gold down. A cooler print can support gold.\nNo new trades 
- 15-30 minutes before or after this release. Not financial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: CPI y/y
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261210-03c61f31f95362db@sharvin0345.github.io
-DTSTAMP:20261212T145146Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
-SUMMARY:USD: Core CPI m/m
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0.2%\nPrev
- ious: 0.3%\nWhat it means for gold: Hotter inflation usually lifts the dol
- lar and pushes gold down. A cooler print can support gold.\nNo new trades 
- 15-30 minutes before or after this release. Not financial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Core CPI m/m
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261210-0f621bbf375374b2@sharvin0345.github.io
-DTSTAMP:20261212T145146Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261210T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261210T214500
-SUMMARY:USD: Core CPI y/y
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 2.9%\nPrev
- ious: 2.6%\nWhat it means for gold: Hotter inflation usually lifts the dol
- lar and pushes gold down. A cooler print can support gold.\nNo new trades 
- 15-30 minutes before or after this release. Not financial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Core CPI y/y
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:usd-20261215-56e3a4969581ec9c@sharvin0345.github.io
-DTSTAMP:20261212T145146Z
+DTSTAMP:20261213T042000Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261215T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261215T214500
 SUMMARY:USD: PPI MoM
@@ -200,7 +40,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261216-fc3ef132a8bf7306@sharvin0345.github.io
-DTSTAMP:20261212T145146Z
+DTSTAMP:20261213T042000Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261216T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261216T214500
 SUMMARY:USD: Retail Sales MoM
@@ -220,7 +60,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261217-333ade689a7d33e7@sharvin0345.github.io
-DTSTAMP:20261212T145146Z
+DTSTAMP:20261213T042000Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261217T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261217T214500
 SUMMARY:USD: Building Permits Prel
@@ -241,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usd-20261217-445bb890368d5004@sharvin0345.github.io
-DTSTAMP:20261212T145146Z
+DTSTAMP:20261213T042000Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261217T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261217T214500
 SUMMARY:USD: Housing Starts
@@ -257,6 +97,109 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:USD news in 30 minutes: Housing Starts
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20261223-81392b9ec5f3541f@sharvin0345.github.io
+DTSTAMP:20261213T042000Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
+SUMMARY:USD: Core PCE Price Index MoM
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0.2%\nPrev
+ ious: 0.3%\nWhat it means for gold: Hotter inflation usually lifts the dol
+ lar and pushes gold down. A cooler print can support gold.\nNo new trades 
+ 15-30 minutes before or after this release. Not financial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: Core PCE Price Index MoM
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20261223-d048c3edb2077fdd@sharvin0345.github.io
+DTSTAMP:20261213T042000Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
+SUMMARY:USD: Durable Goods Orders MoM
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
+ ous: 0.2%\nWhat it means for gold: Stronger-than-forecast USD data usually
+  lifts the dollar and pushes gold down. Weaker data usually does the oppos
+ ite.\nNo new trades 15-30 minutes before or after this release. Not financ
+ ial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: Durable Goods Orders MoM
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20261223-d2d13727d07ada14@sharvin0345.github.io
+DTSTAMP:20261213T042000Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
+SUMMARY:USD: GDP Growth Rate QoQ Final
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
+ ous: 2.2%\nWhat it means for gold: Stronger growth usually lifts the dolla
+ r and pushes gold down. Weaker growth can support gold.\nNo new trades 15-
+ 30 minutes before or after this release. Not financial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: GDP Growth Rate QoQ Final
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20261223-689e4bee13358d88@sharvin0345.github.io
+DTSTAMP:20261213T042000Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
+SUMMARY:USD: Personal Income MoM
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
+ ous: 0.7%\nWhat it means for gold: Stronger-than-forecast USD data usually
+  lifts the dollar and pushes gold down. Weaker data usually does the oppos
+ ite.\nNo new trades 15-30 minutes before or after this release. Not financ
+ ial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: Personal Income MoM
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20261223-93d5146c44e8fbea@sharvin0345.github.io
+DTSTAMP:20261213T042000Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
+SUMMARY:USD: Personal Spending MoM
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: n/a\nPrevi
+ ous: 0.3%\nWhat it means for gold: Stronger-than-forecast USD data usually
+  lifts the dollar and pushes gold down. Weaker data usually does the oppos
+ ite.\nNo new trades 15-30 minutes before or after this release. Not financ
+ ial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: Personal Spending MoM
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
