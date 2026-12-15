@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T10:00:07Z",
+  "generatedAt": "2026-12-15T19:36:18Z",
   "timezone": "Asia/Kuala_Lumpur",
   "window": {
     "start": "2026-12-13",
@@ -149,7 +149,7 @@
       "title": "ADP Employment Change Weekly",
       "impact": "Medium",
       "forecast": null,
-      "previous": "9000",
+      "previous": "1250K",
       "startsAt": "2026-12-22T13:15:00Z",
       "dateKey": "2026-12-22",
       "timeMyt": "9:15 PM",
