@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T14:17:32Z",
+  "generatedAt": "2026-12-15T10:00:07Z",
   "timezone": "Asia/Kuala_Lumpur",
   "window": {
     "start": "2026-12-13",
@@ -47,7 +47,7 @@
       "id": "usd-20261215-60ce41798c8e2e59@sharvin0345.github.io",
       "title": "PPI m/m",
       "impact": "High",
-      "forecast": "-0.2%",
+      "forecast": "-0.1%",
       "previous": "0.3%",
       "startsAt": "2026-12-15T13:30:00Z",
       "dateKey": "2026-12-15",
@@ -92,7 +92,7 @@
       "id": "usd-20261217-f94f7a06c31d2bf4@sharvin0345.github.io",
       "title": "Philly Fed Manufacturing Index",
       "impact": "Medium",
-      "forecast": "11.8",
+      "forecast": "12.3",
       "previous": "6.3",
       "startsAt": "2026-12-17T13:30:00Z",
       "dateKey": "2026-12-17",
