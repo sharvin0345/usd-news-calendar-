@@ -19,11 +19,11 @@ TZNAME:MYT
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:usd-20261223-81392b9ec5f3541f@sharvin0345.github.io
-DTSTAMP:20261220T051003Z
+UID:usd-20261223-43cdf99f324c3330@sharvin0345.github.io
+DTSTAMP:20261220T171536Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
-SUMMARY:USD: Core PCE Price Index MoM
+SUMMARY:USD: Core PCE Price Index m/m
 DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0.2%\nPrev
  ious: 0.3%\nWhat it means for gold: Hotter inflation usually lifts the dol
  lar and pushes gold down. A cooler print can support gold.\nNo new trades 
@@ -34,39 +34,18 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Core PCE Price Index MoM
+DESCRIPTION:USD news in 30 minutes: Core PCE Price Index m/m
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:usd-20261223-d048c3edb2077fdd@sharvin0345.github.io
-DTSTAMP:20261220T051003Z
+UID:usd-20261223-c881f5a72fe3c506@sharvin0345.github.io
+DTSTAMP:20261220T171536Z
 DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
 DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
-SUMMARY:USD: Durable Goods Orders MoM
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: -0.5%\nPre
- vious: 0.2%\nWhat it means for gold: Stronger-than-forecast USD data usual
- ly lifts the dollar and pushes gold down. Weaker data usually does the opp
- osite.\nNo new trades 15-30 minutes before or after this release. Not fina
- ncial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Durable Goods Orders MoM
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261223-d2d13727d07ada14@sharvin0345.github.io
-DTSTAMP:20261220T051003Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
-SUMMARY:USD: GDP Growth Rate QoQ Final
+SUMMARY:USD: Final GDP q/q
 DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 4.3%\nPrev
- ious: 2.2%\nWhat it means for gold: Stronger growth usually lifts the doll
+ ious: 4.3%\nWhat it means for gold: Stronger growth usually lifts the doll
  ar and pushes gold down. Weaker growth can support gold.\nNo new trades 15
  -30 minutes before or after this release. Not financial advice.
 LOCATION:Malaysia time
@@ -75,49 +54,7 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: GDP Growth Rate QoQ Final
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261223-689e4bee13358d88@sharvin0345.github.io
-DTSTAMP:20261220T051003Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
-SUMMARY:USD: Personal Income MoM
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0.3%\nPrev
- ious: 0.7%\nWhat it means for gold: Stronger-than-forecast USD data usuall
- y lifts the dollar and pushes gold down. Weaker data usually does the oppo
- site.\nNo new trades 15-30 minutes before or after this release. Not finan
- cial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Personal Income MoM
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:usd-20261223-93d5146c44e8fbea@sharvin0345.github.io
-DTSTAMP:20261220T051003Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
-SUMMARY:USD: Personal Spending MoM
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0.3%\nPrev
- ious: 0.3%\nWhat it means for gold: Stronger-than-forecast USD data usuall
- y lifts the dollar and pushes gold down. Weaker data usually does the oppo
- site.\nNo new trades 15-30 minutes before or after this release. Not finan
- cial advice.
-LOCATION:Malaysia time
-URL:https://sharvin0345.github.io/usd-news-calendar-/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Personal Spending MoM
+DESCRIPTION:USD news in 30 minutes: Final GDP q/q
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
