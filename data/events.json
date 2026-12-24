@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T06:14:13Z",
+  "generatedAt": "2026-12-24T18:41:18Z",
   "timezone": "Asia/Kuala_Lumpur",
   "window": {
     "start": "2026-12-20",
@@ -131,7 +131,7 @@
       "id": "usd-20261230-aba2ea125e48292c@sharvin0345.github.io",
       "title": "Chicago PMI",
       "impact": "Medium",
-      "forecast": "56",
+      "forecast": "55.9",
       "previous": "57.4",
       "startsAt": "2026-12-30T14:45:00Z",
       "dateKey": "2026-12-30",
