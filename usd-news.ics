@@ -19,42 +19,125 @@ TZNAME:MYT
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:usd-20261223-43cdf99f324c3330@sharvin0345.github.io
-DTSTAMP:20261226T055950Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
-SUMMARY:USD: Core PCE Price Index m/m
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 0.2%\nPrev
- ious: 0.3%\nWhat it means for gold: Hotter inflation usually lifts the dol
- lar and pushes gold down. A cooler print can support gold.\nNo new trades 
- 15-30 minutes before or after this release. Not financial advice.
+UID:usd-20270105-41223abc390702d5@sharvin0345.github.io
+DTSTAMP:20261226T173820Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20270105T230000
+DTEND;TZID=Asia/Kuala_Lumpur:20270105T231500
+SUMMARY:USD: ISM Manufacturing PMI
+DESCRIPTION:Time: 11:00 PM Malaysia time\nImpact: High\nForecast: 55\nPrevi
+ ous: 55.4\nWhat it means for gold: A stronger reading usually lifts the do
+ llar and pushes gold down. A weaker reading can support gold.\nNo new trad
+ es 15-30 minutes before or after this release. Not financial advice.
 LOCATION:Malaysia time
 URL:https://sharvin0345.github.io/usd-news-calendar-/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Core PCE Price Index m/m
+DESCRIPTION:USD news in 30 minutes: ISM Manufacturing PMI
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:usd-20261223-c881f5a72fe3c506@sharvin0345.github.io
-DTSTAMP:20261226T055950Z
-DTSTART;TZID=Asia/Kuala_Lumpur:20261223T213000
-DTEND;TZID=Asia/Kuala_Lumpur:20261223T214500
-SUMMARY:USD: Final GDP q/q
-DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 4.3%\nPrev
- ious: 4.3%\nWhat it means for gold: Stronger growth usually lifts the doll
- ar and pushes gold down. Weaker growth can support gold.\nNo new trades 15
- -30 minutes before or after this release. Not financial advice.
+UID:usd-20270105-b8e396cf7428dbdf@sharvin0345.github.io
+DTSTAMP:20261226T173820Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20270105T230000
+DTEND;TZID=Asia/Kuala_Lumpur:20270105T231500
+SUMMARY:USD: JOLTs Job Openings
+DESCRIPTION:Time: 11:00 PM Malaysia time\nImpact: High\nForecast: 7.75\nPre
+ vious: 7.739\nWhat it means for gold: Stronger-than-forecast USD data usua
+ lly lifts the dollar and pushes gold down. Weaker data usually does the op
+ posite.\nNo new trades 15-30 minutes before or after this release. Not fin
+ ancial advice.
 LOCATION:Malaysia time
 URL:https://sharvin0345.github.io/usd-news-calendar-/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:USD news in 30 minutes: Final GDP q/q
+DESCRIPTION:USD news in 30 minutes: JOLTs Job Openings
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20270107-67e1c23751bb4055@sharvin0345.github.io
+DTSTAMP:20261226T173820Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20270107T230000
+DTEND;TZID=Asia/Kuala_Lumpur:20270107T231500
+SUMMARY:USD: ISM Services PMI
+DESCRIPTION:Time: 11:00 PM Malaysia time\nImpact: High\nForecast: 55.3\nPre
+ vious: 55.8\nWhat it means for gold: A stronger reading usually lifts the 
+ dollar and pushes gold down. A weaker reading can support gold.\nNo new tr
+ ades 15-30 minutes before or after this release. Not financial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: ISM Services PMI
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20270108-e3e8af6ac5af9098@sharvin0345.github.io
+DTSTAMP:20261226T173820Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20270108T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20270108T214500
+SUMMARY:USD: Non Farm Payrolls
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 70K\nPrevi
+ ous: -6K\nWhat it means for gold: More jobs than forecast usually strength
+ ens the dollar and pushes gold down. A weak jobs number can lift gold.\nNo
+  new trades 15-30 minutes before or after this release. Not financial advi
+ ce.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: Non Farm Payrolls
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20270108-5931dcc8aad382b2@sharvin0345.github.io
+DTSTAMP:20261226T173820Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20270108T213000
+DTEND;TZID=Asia/Kuala_Lumpur:20270108T214500
+SUMMARY:USD: Unemployment Rate
+DESCRIPTION:Time: 9:30 PM Malaysia time\nImpact: High\nForecast: 4.1%\nPrev
+ ious: 4%\nWhat it means for gold: A higher unemployment rate usually weake
+ ns the dollar and can lift gold. A lower rate usually pushes gold down.\nN
+ o new trades 15-30 minutes before or after this release. Not financial adv
+ ice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: Unemployment Rate
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-20270108-0a16dca1d508dc61@sharvin0345.github.io
+DTSTAMP:20261226T173820Z
+DTSTART;TZID=Asia/Kuala_Lumpur:20270108T230000
+DTEND;TZID=Asia/Kuala_Lumpur:20270108T231500
+SUMMARY:USD: Michigan Consumer Sentiment Prel
+DESCRIPTION:Time: 11:00 PM Malaysia time\nImpact: High\nForecast: 55.8\nPre
+ vious: 55.7\nWhat it means for gold: A stronger reading usually lifts the 
+ dollar and pushes gold down. A weaker reading can support gold.\nNo new tr
+ ades 15-30 minutes before or after this release. Not financial advice.
+LOCATION:Malaysia time
+URL:https://sharvin0345.github.io/usd-news-calendar-/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USD news in 30 minutes: Michigan Consumer Sentiment Prel
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
