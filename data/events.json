@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T17:38:20Z",
+  "generatedAt": "2026-12-27T05:52:19Z",
   "timezone": "Asia/Kuala_Lumpur",
   "window": {
     "start": "2026-12-27",
@@ -29,60 +29,30 @@
   ],
   "events": [
     {
-      "id": "usd-20261228-656893d3189a2651@sharvin0345.github.io",
-      "title": "Goods Trade Balance Adv",
-      "impact": "Medium",
-      "forecast": "-148",
-      "previous": "-149.5",
-      "startsAt": "2026-12-28T13:30:00Z",
-      "dateKey": "2026-12-28",
-      "timeMyt": "9:30 PM",
-      "nearSessions": [
-        "9:30 PM"
-      ],
-      "goldNote": "Stronger-than-forecast USD data usually lifts the dollar and pushes gold down. Weaker data usually does the opposite.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261228-38df239effb456f5@sharvin0345.github.io",
-      "title": "Dallas Fed Manufacturing Index",
-      "impact": "Medium",
+      "id": "usd-20261230-05f10db5df5b6ad0@sharvin0345.github.io",
+      "title": "FOMC Meeting Minutes",
+      "impact": "High",
       "forecast": null,
-      "previous": "6.8",
-      "startsAt": "2026-12-28T15:30:00Z",
-      "dateKey": "2026-12-28",
-      "timeMyt": "11:30 PM",
-      "nearSessions": [],
-      "goldNote": "Stronger-than-forecast USD data usually lifts the dollar and pushes gold down. Weaker data usually does the opposite.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261230-aba2ea125e48292c@sharvin0345.github.io",
-      "title": "Chicago PMI",
-      "impact": "Medium",
-      "forecast": "55.9",
-      "previous": "57.4",
-      "startsAt": "2026-12-30T14:45:00Z",
-      "dateKey": "2026-12-30",
-      "timeMyt": "10:45 PM",
-      "nearSessions": [],
-      "goldNote": "A stronger reading usually lifts the dollar and pushes gold down. A weaker reading can support gold.",
-      "source": "TradingView"
-    },
-    {
-      "id": "usd-20261231-7b9123fb05226615@sharvin0345.github.io",
-      "title": "Initial Jobless Claims",
-      "impact": "Medium",
-      "forecast": "190K",
-      "previous": "181K",
-      "startsAt": "2026-12-31T13:30:00Z",
+      "previous": null,
+      "startsAt": "2026-12-30T19:00:00Z",
       "dateKey": "2026-12-31",
-      "timeMyt": "9:30 PM",
-      "nearSessions": [
-        "9:30 PM"
-      ],
-      "goldNote": "More people out of work usually weakens the dollar and can lift gold. Fewer claims usually push gold down.",
-      "source": "TradingView"
+      "timeMyt": "3:00 AM",
+      "nearSessions": [],
+      "goldNote": "A hawkish Fed or higher rates usually pushes gold down. A cut or a dovish tone usually supports gold.",
+      "source": "Forex Factory"
+    },
+    {
+      "id": "usd-20270101-fb703c62c7104d3d@sharvin0345.github.io",
+      "title": "Bank Holiday",
+      "impact": "Holiday",
+      "forecast": null,
+      "previous": null,
+      "startsAt": "2027-01-01T13:00:00Z",
+      "dateKey": "2027-01-01",
+      "timeMyt": "9:00 PM",
+      "nearSessions": [],
+      "goldNote": "US holiday: liquidity is thin and spreads can be wide, so standing aside is the safer choice.",
+      "source": "Forex Factory"
     },
     {
       "id": "usd-20270105-501e0e7b2216bc1c@sharvin0345.github.io",
